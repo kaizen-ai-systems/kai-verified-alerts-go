@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+/kai-verified-alerts-go
+/kai-verified-alerts-go.exe
+*.test
